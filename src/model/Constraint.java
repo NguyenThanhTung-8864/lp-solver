@@ -24,6 +24,8 @@ public class Constraint {
          return A;
         }
     }
-
-
+    public boolean isSatified (Point p){
+        if(p.x * this.a + p.y * this.b <= this.c) return true;
+        else  return false;
+    }
 }
